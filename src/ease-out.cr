@@ -1,8 +1,8 @@
 require "./tween"
+require "./ease-in"
 
 class Garnet::Tween::EaseOut < Garnet::Tween
-  @@ease_in = EaseIn.new(0)
   def calc(lf)
-    1_f32 - @@ease_in.calc(lf)
+    1_f32 - EaseIn.curve(lf)
   end
 end
