@@ -18,7 +18,15 @@ A collection of various tweening algorithms
 
 ```crystal
 require "garnet-tween"
+
+tween = Garnet::Tween::EaseInOut.new(2_f32) # duration, in any time unit
+tween.update(0.5_f32)
+tween.fraction  # eased progress
+tween.complete? # => false
 ```
+
+`Linear`, `EaseIn`, `EaseOut` and `EaseInOut` are available. The cubic
+curve itself is the pure `Garnet::Tween::EaseIn.curve(fraction)`.
 
 ## Contributing
 
