@@ -1,5 +1,10 @@
 # garnet-tween
 
+> **Deprecated (legacy shard):** Superseded by `Garnet::ECS::Gameplay` tweens
+> in `garnet-ecs` (`ecs/src/garnet-ecs/gameplay/tween.cr`) and `garnet-animation`
+> (`Garnet::Animation::Ease`, `Tween`, `ValueTween`). Retained only for
+> historical compatibility; new code should not depend on it.
+
 A collection of various tweening algorithms
 
 ## Installation
