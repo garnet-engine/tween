@@ -10,7 +10,7 @@ describe Tween::EaseOut do
       tween.should be_a(Tween)
       tween.complete?.should eq(false)
       tween.linear_fraction.should eq(0)
-      tween.fraction.should eq(1)
+      tween.fraction.should eq(0)
     end
   end
 
@@ -21,7 +21,7 @@ describe Tween::EaseOut do
       tween.should be_a(Tween)
       tween.complete?.should eq(false)
       tween.linear_fraction.should eq(0.25f32)
-      tween.fraction.should eq(0.984375f32)
+      tween.fraction.should eq(0.578125f32)
     end
   end
 
@@ -43,7 +43,7 @@ describe Tween::EaseOut do
       tween.should be_a(Tween)
       tween.complete?.should eq(false)
       tween.linear_fraction.should eq(0.75f32)
-      tween.fraction.should eq(0.578125f32)
+      tween.fraction.should eq(0.984375f32)
     end
   end
 
@@ -54,7 +54,7 @@ describe Tween::EaseOut do
       tween.should be_a(Tween)
       tween.complete?.should eq(true)
       tween.linear_fraction.should eq(1f32)
-      tween.fraction.should eq(0)
+      tween.fraction.should eq(1)
     end
   end
 
@@ -65,7 +65,7 @@ describe Tween::EaseOut do
       tween.should be_a(Tween)
       tween.complete?.should eq(true)
       tween.linear_fraction.should eq(1f32)
-      tween.fraction.should eq(0)
+      tween.fraction.should eq(1)
     end
   end
 end
