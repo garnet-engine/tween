@@ -15,7 +15,7 @@ describe Tween::EaseIn do
       lf = step / 64_f32
       cube = ->(value : Float32) { value * value * value }
       Tween::EaseIn.new(1_f32).calc(lf).should eq(cube.call(lf))
-      Tween::EaseOut.new(1_f32).calc(lf).should eq(1_f32 - cube.call(lf))
+      Tween::EaseOut.new(1_f32).calc(lf).should eq(1_f32 - cube.call(1_f32 - lf))
       expected = lf < 0.5 ? cube.call(lf * 2) / 2 : 1 - cube.call((1 - lf) * 2) / 2
       Tween::EaseInOut.new(1_f32).calc(lf).should eq(expected)
     end
